@@ -1,0 +1,46 @@
+name: Patch Bug Report
+description: Report a typo, UI/image glitch, crash, or untranslated line in an English patch.
+labels: ["bug-report"]
+body:
+  - type: dropdown
+    id: game
+    attributes:
+      label: Game / Patch
+      options:
+        - anemoi
+        - Other / Website
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Patch Version
+      placeholder: "e.g., v0.9.2-beta"
+  - type: dropdown
+    id: category
+    attributes:
+      label: Category
+      options:
+        - translation-typo
+        - ui-glitch
+        - crash
+        - untranslated
+        - installation
+    validations:
+      required: true
+  - type: input
+    id: scene
+    attributes:
+      label: Scene / Chapter / Line
+      placeholder: "e.g., Day 4 Afternoon - Cafe"
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to Reproduce
+      placeholder: "1. Apply patch...\n2. Open scene..."
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected vs. Actual Behavior

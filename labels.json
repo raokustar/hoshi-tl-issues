@@ -1,0 +1,9 @@
+[
+  { "name": "bug-report", "color": "38bdf8", "description": "Community bug report submitted from hoshi.tl" },
+  { "name": "translation-typo", "color": "a78bfa", "description": "Typo, grammar, or awkward phrasing" },
+  { "name": "ui-glitch", "color": "f472b6", "description": "Line wrap, image, or UI layout issue" },
+  { "name": "crash", "color": "ef4444", "description": "Game crash, freeze, or hook failure" },
+  { "name": "untranslated", "color": "f59e0b", "description": "Remaining Japanese text or graphic" },
+  { "name": "installation", "color": "94a3b8", "description": "Patch installation or setup issue" },
+  { "name": "game:anemoi", "color": "0284c7", "description": "Issue affecting anemoi English patch" }
+]
